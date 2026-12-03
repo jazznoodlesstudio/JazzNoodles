@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660"><defs><linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#1E63D1"/><stop offset="1" stop-color="#6FB6FF"/></linearGradient><marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E63D1"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6680"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E07A5F"/></marker><marker id="agr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A9D8F"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A6A00"/></marker><marker id="al" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B47B8"/></marker></defs><rect width="1200" height="660" fill="#F8FAFF"/>
+<rect x="0" y="0" width="1200" height="8" fill="url(#sky)"/>
+<text x="60" y="72" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="32" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">遞迴自我改善（RSI）：模型自己爬山</text>
+<text x="60" y="110" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">模型自動跑評測、分析失敗、修改 Agent 框架程式碼，再用分數驗證改動是否有效</text>
+<text x="60" y="632" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">來源：Klein 團隊演講（GPT 5.6 Soul 實測）</text>
+<text x="1140" y="632" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="500" fill="#5B6680" text-anchor="end" xml:space="preserve">Jazznoodles · AI Engineer Code Summit 2026</text>
+<circle cx="340" cy="380" r="175" fill="none" stroke="#6FB6FF" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="340" y="374" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#1E63D1" text-anchor="middle" xml:space="preserve">Agent Harness</text>
+<text x="340" y="400" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">由模型改寫</text>
+<rect x="240.0" y="167.0" width="200" height="76" rx="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="1.5"/>
+<text x="340.0" y="196.875" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">1 執行評測</text>
+<text x="340.0" y="225.025" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">跑完整 eval set</text>
+<rect x="415.0" y="342.0" width="200" height="76" rx="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="1.5"/>
+<text x="515.0" y="371.875" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">2 分析失敗</text>
+<text x="515.0" y="400.025" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">歸納失敗模式</text>
+<rect x="240.0" y="517.0" width="200" height="76" rx="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="1.5"/>
+<text x="340.0" y="546.875" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">3 修改框架</text>
+<text x="340.0" y="575.025" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">改 prompt・工具・流程碼</text>
+<rect x="65.0" y="342.0" width="200" height="76" rx="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="1.5"/>
+<text x="165.0" y="371.875" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">4 重新評分</text>
+<text x="165.0" y="400.025" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">分數上升才保留</text>
+<path d="M-9,-8 L9,0 L-9,8 z" fill="#1E63D1" transform="translate(463.7,256.3) rotate(45.0)"/>
+<path d="M-9,-8 L9,0 L-9,8 z" fill="#1E63D1" transform="translate(463.7,503.7) rotate(135.0)"/>
+<path d="M-9,-8 L9,0 L-9,8 z" fill="#1E63D1" transform="translate(216.3,503.7) rotate(225.0)"/>
+<path d="M-9,-8 L9,0 L-9,8 z" fill="#1E63D1" transform="translate(216.3,256.3) rotate(315.0)"/>
+<rect x="640" y="170" width="500" height="250" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="664" y="206" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">評測分數隨迭代爬升（示意）</text>
+<path d="M680,364 L750,364 L750,336 L820,336 L820,320 L890,320 L890,288 L960,288 L960,274 L1030,274 L1030,251 L1100,251" fill="none" stroke="#1E63D1" stroke-width="3"/>
+<line x1="680" y1="390" x2="1110" y2="390" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="1110" y="410" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="12" font-weight="400" fill="#5B6680" text-anchor="end" xml:space="preserve">迭代次數 →</text>
+<rect x="640" y="445" width="500" height="70" rx="14" fill="#FFF5DA" stroke="#FFD166" stroke-width="1.5"/>
+<text x="664" y="476" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="700" fill="#9A6A00" text-anchor="start" xml:space="preserve">延伸案例</text>
+<text x="664" y="500" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">模型自主重寫 GPU 推論核心（kernels），省下約 20% 伺服器成本</text>
+<rect x="640" y="530" width="500" height="70" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="664" y="561" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="700" fill="#1E63D1" text-anchor="start" xml:space="preserve">架構評估指標</text>
+<text x="664" y="585" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">Accuracy 之外，同時追蹤 Token 效率（$ / Task）</text></svg>

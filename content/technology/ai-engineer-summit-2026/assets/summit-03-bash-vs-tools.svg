@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760"><defs><linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#1E63D1"/><stop offset="1" stop-color="#6FB6FF"/></linearGradient><marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E63D1"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6680"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E07A5F"/></marker><marker id="agr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A9D8F"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A6A00"/></marker><marker id="al" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B47B8"/></marker></defs><rect width="1200" height="760" fill="#F8FAFF"/>
+<rect x="0" y="0" width="1200" height="8" fill="url(#sky)"/>
+<text x="60" y="72" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="32" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">給模型一台電腦，而不是一個工具箱</text>
+<text x="60" y="110" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">Google DeepMind 以 Gemini 4 Carbon 跑 350 項任務，比較 20 種專用工具與單一 bash 工具</text>
+<text x="60" y="732" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">來源：Google DeepMind 演講</text>
+<text x="1140" y="732" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="500" fill="#5B6680" text-anchor="end" xml:space="preserve">Jazznoodles · AI Engineer Code Summit 2026</text>
+<rect x="60" y="150" width="520" height="430" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="84" y="188" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">A｜傳統 Harness：20 種專用工具</text>
+<rect x="84" y="210" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="138" y="230" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">read_file</text>
+<rect x="202" y="210" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="256" y="230" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">write_file</text>
+<rect x="320" y="210" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="374" y="230" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">edit_lines</text>
+<rect x="438" y="210" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="492" y="230" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">list_dir</text>
+<rect x="84" y="250" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="138" y="270" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">grep</text>
+<rect x="202" y="250" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="256" y="270" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">glob</text>
+<rect x="320" y="250" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="374" y="270" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">move</text>
+<rect x="438" y="250" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="492" y="270" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">delete</text>
+<rect x="84" y="290" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="138" y="310" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">run_test</text>
+<rect x="202" y="290" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="256" y="310" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">lint</text>
+<rect x="320" y="290" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="374" y="310" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">diff</text>
+<rect x="438" y="290" width="108" height="30" rx="8" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="492" y="310" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1E63D1" text-anchor="middle" xml:space="preserve">…</text>
+<text x="84" y="352" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="600" fill="#5B6680" text-anchor="start" xml:space="preserve">每改一處就是一輪推論：</text>
+<rect x="84" y="374" width="80" height="28" rx="14" fill="#F1EDFF" stroke="#F1EDFF" stroke-width="1.5"/>
+<text x="124.0" y="392.55" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="700" fill="#5B47B8" text-anchor="middle" xml:space="preserve">第 1 輪</text>
+<path d="M170,388 L250,388" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<text x="258" y="393" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1F2A44" text-anchor="start" xml:space="preserve">read_file</text>
+<text x="380" y="393" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">→ 結果回傳模型</text>
+<rect x="84" y="410" width="80" height="28" rx="14" fill="#F1EDFF" stroke="#F1EDFF" stroke-width="1.5"/>
+<text x="124.0" y="428.55" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="700" fill="#5B47B8" text-anchor="middle" xml:space="preserve">第 2 輪</text>
+<path d="M170,424 L250,424" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<text x="258" y="429" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1F2A44" text-anchor="start" xml:space="preserve">edit_lines</text>
+<text x="380" y="429" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">→ 結果回傳模型</text>
+<rect x="84" y="446" width="80" height="28" rx="14" fill="#F1EDFF" stroke="#F1EDFF" stroke-width="1.5"/>
+<text x="124.0" y="464.55" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="700" fill="#5B47B8" text-anchor="middle" xml:space="preserve">第 3 輪</text>
+<path d="M170,460 L250,460" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<text x="258" y="465" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1F2A44" text-anchor="start" xml:space="preserve">read_file</text>
+<text x="380" y="465" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">→ 結果回傳模型</text>
+<rect x="84" y="482" width="80" height="28" rx="14" fill="#F1EDFF" stroke="#F1EDFF" stroke-width="1.5"/>
+<text x="124.0" y="500.55" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="700" fill="#5B47B8" text-anchor="middle" xml:space="preserve">…</text>
+<path d="M170,496 L250,496" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<text x="258" y="501" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1F2A44" text-anchor="start" xml:space="preserve">…</text>
+<text x="380" y="501" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">→ 結果回傳模型</text>
+<rect x="84" y="518" width="80" height="28" rx="14" fill="#F1EDFF" stroke="#F1EDFF" stroke-width="1.5"/>
+<text x="124.0" y="536.55" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="700" fill="#5B47B8" text-anchor="middle" xml:space="preserve">第 N 輪</text>
+<path d="M170,532 L250,532" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<text x="258" y="537" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#1F2A44" text-anchor="start" xml:space="preserve">run_test</text>
+<text x="380" y="537" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">→ 結果回傳模型</text>
+<rect x="620" y="150" width="520" height="430" rx="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="2"/>
+<text x="644" y="188" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#1E63D1" text-anchor="start" xml:space="preserve">B｜Bash-only：只給一個終端機</text>
+<rect x="644" y="210" width="472" height="210" rx="10" fill="#1F2A44" stroke="#1F2A44" stroke-width="1.5"/>
+<circle cx="664" cy="228" r="5" fill="#FF6B6B"/>
+<circle cx="682" cy="228" r="5" fill="#FFD166"/>
+<circle cx="700" cy="228" r="5" fill="#5BD69A"/>
+<text x="664" y="262" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="400" fill="#FFD166" text-anchor="start" xml:space="preserve">$ cat &gt; fix.py &lt;&lt;'EOF'</text>
+<text x="664" y="288" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">for f in glob('src/**/*.py'):</text>
+<text x="664" y="314" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">    src = open(f).read()</text>
+<text x="664" y="340" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">    open(f,'w').write(patch(src))</text>
+<text x="664" y="366" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">EOF</text>
+<text x="664" y="392" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="400" fill="#FFD166" text-anchor="start" xml:space="preserve">$ python fix.py &amp;&amp; pytest -q</text>
+<text x="644" y="456" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="600" fill="#1F2A44" text-anchor="start" xml:space="preserve">模型自己寫一支腳本，一次批次完成所有修改</text>
+<text x="644" y="488" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">・對話輪數大幅減少</text>
+<text x="644" y="516" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">・工具定義不再佔用 Context</text>
+<text x="644" y="544" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">・不必為每個動作設計專用工具</text>
+<text x="60" y="615" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">實測結果</text>
+<rect x="60" y="633" width="350" height="64" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="80" y="671" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">準確率</text>
+<text x="390" y="671" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="600" fill="#5B6680" text-anchor="end" xml:space="preserve">兩者幾乎相同</text>
+<rect x="425" y="633" width="350" height="64" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="445" y="671" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">對話輪數</text>
+<text x="755" y="671" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="600" fill="#1E63D1" text-anchor="end" xml:space="preserve">Bash-only 大幅減少</text>
+<rect x="790" y="633" width="350" height="64" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="810" y="671" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">Token / 成本</text>
+<text x="1120" y="671" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="600" fill="#1E63D1" text-anchor="end" xml:space="preserve">約減半，部分情境省到 3 倍</text></svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640"><defs><linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#1E63D1"/><stop offset="1" stop-color="#6FB6FF"/></linearGradient><marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E63D1"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6680"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E07A5F"/></marker><marker id="agr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A9D8F"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A6A00"/></marker><marker id="al" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B47B8"/></marker></defs><rect width="1200" height="640" fill="#F8FAFF"/>
+<rect x="0" y="0" width="1200" height="8" fill="url(#sky)"/>
+<text x="60" y="72" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="32" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">瓶頸搬家：Agent 越多，越需要人類把關</text>
+<text x="60" y="110" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">產出速度提高後，限制從「寫程式」移到測試、營運與信任</text>
+<text x="60" y="612" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">來源：Steve Yegge、Ramp 演講</text>
+<text x="1140" y="612" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="500" fill="#5B6680" text-anchor="end" xml:space="preserve">Jazznoodles · AI Engineer Code Summit 2026</text>
+<text x="80" y="180" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">過去</text>
+<rect x="80.0" y="205" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="200.0" y="238.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">需求與規格</text>
+<path d="M200,261 L200,279" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<rect x="130.0" y="283" width="140" height="56" rx="14" fill="#FCEDE8" stroke="#E07A5F" stroke-width="1.5"/>
+<text x="200.0" y="316.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#E07A5F" text-anchor="middle" xml:space="preserve">寫程式</text>
+<path d="M200,339 L200,357" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<rect x="80.0" y="361" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="200.0" y="394.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">測試與審查</text>
+<path d="M200,417 L200,435" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<rect x="80.0" y="439" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="200.0" y="472.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">部署與營運</text>
+<text x="400" y="180" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">導入 Agent 工廠後</text>
+<rect x="400.0" y="205" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="520.0" y="238.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">需求與規格</text>
+<path d="M520,261 L520,279" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<rect x="400.0" y="283" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="520.0" y="316.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">寫程式（Agent）</text>
+<path d="M520,339 L520,357" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<rect x="450.0" y="361" width="140" height="56" rx="14" fill="#FCEDE8" stroke="#E07A5F" stroke-width="1.5"/>
+<text x="520.0" y="394.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#E07A5F" text-anchor="middle" xml:space="preserve">測試與審查</text>
+<path d="M520,417 L520,435" fill="none" stroke="#5B6680" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ag)"/>
+<rect x="400.0" y="439" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="520.0" y="472.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">部署與營運</text>
+<text x="520" y="548" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="1" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve"></text>
+<rect x="720" y="165" width="420" height="175" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="744" y="200" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">Steve Yegge：20 個 Agent 營運 25 年老遊戲</text>
+<text x="744" y="232" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">・一天產出約 100 個新功能</text>
+<text x="744" y="258" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">・玩家測試與營運團隊跟不上</text>
+<text x="744" y="284" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">・Agent 之間出現互相推卸責任</text>
+<text x="744" y="310" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">→ Agent 越多，需要越多人類管理</text>
+<rect x="720" y="360" width="420" height="150" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="744" y="395" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">Ramp：約 75% 程式碼由內部 Agent 撰寫</text>
+<text x="744" y="427" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">・公開 Agent 的對話與排錯軌跡</text>
+<text x="744" y="453" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">・團隊一起審查架構、建立信任</text>
+<text x="744" y="479" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">・工程師不再單打獨鬥，轉向架構與產品願景</text>
+<text x="600" y="588" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="600" fill="#E07A5F" text-anchor="middle" xml:space="preserve">紅框＝產能限制所在</text></svg>

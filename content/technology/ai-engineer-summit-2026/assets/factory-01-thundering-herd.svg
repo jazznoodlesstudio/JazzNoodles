@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" xmlns:c2pa="http://c2pa.org/manifest"><defs><linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#1E63D1"/><stop offset="1" stop-color="#6FB6FF"/></linearGradient><marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E63D1"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6680"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E07A5F"/></marker><marker id="agr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A9D8F"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A6A00"/></marker><marker id="al" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B47B8"/></marker></defs><rect width="1200" height="780" fill="#F8FAFF"/>
+<rect x="0" y="0" width="1200" height="8" fill="url(#sky)"/>
+<text x="60" y="72" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="32" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">驚群效應：一個 Bug 喚醒 900 個 Agent</text>
+<text x="60" y="110" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">Harvey 的教訓：問題常出在 Agent 外圍的基礎設施，調度層要先做去重、公平佇列與並發配額</text>
+<text x="60" y="752" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">來源：Harvey 演講（Spectre 雲端 Agent 平台）</text>
+<text x="1140" y="752" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="500" fill="#5B6680" text-anchor="end" xml:space="preserve">Jazznoodles · AI Engineer Code Summit 2026</text>
+<rect x="60" y="150" width="1080" height="250" rx="14" fill="#FCEDE8" stroke="#E07A5F" stroke-width="1.5"/>
+<text x="84" y="186" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="700" fill="#E07A5F" text-anchor="start" xml:space="preserve">事故｜Webhook 直接接上 Agent</text>
+<rect x="84" y="215" width="170" height="150" rx="14" fill="#FFFFFF" stroke="#E07A5F" stroke-width="1.5"/>
+<text x="169.0" y="271.45000000000005" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">生產環境 Bug</text>
+<text x="169.0" y="299.6" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">連續觸發</text>
+<text x="169.0" y="319.75000000000006" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">大量警報</text>
+<path d="M254,250 L300,250" fill="none" stroke="#E07A5F" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M254,275 L300,275" fill="none" stroke="#E07A5F" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M254,300 L300,300" fill="none" stroke="#E07A5F" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M254,325 L300,325" fill="none" stroke="#E07A5F" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<rect x="304" y="210" width="380" height="160" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<circle cx="326" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="346" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="366" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="386" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="406" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="426" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="446" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="466" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="486" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="506" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="526" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="546" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="566" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="586" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="606" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="626" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="646" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="666" cy="228" r="6" fill="#E07A5F"/>
+<circle cx="326" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="346" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="366" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="386" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="406" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="426" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="446" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="466" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="486" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="506" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="526" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="546" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="566" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="586" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="606" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="626" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="646" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="666" cy="248" r="6" fill="#E07A5F"/>
+<circle cx="326" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="346" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="366" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="386" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="406" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="426" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="446" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="466" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="486" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="506" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="526" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="546" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="566" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="586" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="606" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="626" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="646" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="666" cy="268" r="6" fill="#E07A5F"/>
+<circle cx="326" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="346" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="366" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="386" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="406" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="426" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="446" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="466" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="486" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="506" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="526" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="546" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="566" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="586" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="606" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="626" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="646" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="666" cy="288" r="6" fill="#E07A5F"/>
+<circle cx="326" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="346" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="366" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="386" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="406" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="426" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="446" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="466" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="486" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="506" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="526" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="546" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="566" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="586" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="606" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="626" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="646" cy="308" r="6" fill="#E07A5F"/>
+<circle cx="666" cy="308" r="6" fill="#E07A5F"/>
+<text x="494" y="362" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="600" fill="#E07A5F" text-anchor="middle" xml:space="preserve">瞬間喚醒 900 個 Agent（示意）</text>
+<path d="M684,290 L730,290" fill="none" stroke="#E07A5F" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<rect x="734" y="215" width="180" height="150" rx="14" fill="#FFFFFF" stroke="#E07A5F" stroke-width="1.5"/>
+<text x="824.0" y="271.45000000000005" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">同一個環境</text>
+<text x="824.0" y="299.6" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">搶運算資源</text>
+<text x="824.0" y="319.75000000000006" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">同時修同一個問題</text>
+<path d="M914,290 L960,290" fill="none" stroke="#E07A5F" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<rect x="964" y="215" width="152" height="150" rx="14" fill="#E07A5F" stroke="#E07A5F" stroke-width="1.5"/>
+<text x="1040.0" y="281.45" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">基礎設施</text>
+<text x="1040.0" y="311.15" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">被打掛</text>
+<text x="1040" y="300" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle"></text>
+<rect x="60" y="425" width="1080" height="250" rx="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="2"/>
+<text x="84" y="461" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="700" fill="#1E63D1" text-anchor="start" xml:space="preserve">重構後｜調度層像分散式系統一樣設計</text>
+<rect x="84" y="490" width="150" height="150" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="159.0" y="556.525" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">大量警報</text>
+<text x="159.0" y="584.675" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">同一個根因</text>
+<path d="M234,565 L270,565" fill="none" stroke="#1E63D1" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="274" y="490" width="180" height="150" rx="14" fill="#E8F2FF" stroke="#6FB6FF" stroke-width="1.5"/>
+<text x="364.0" y="546.45" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="700" fill="#1E63D1" text-anchor="middle" xml:space="preserve">① 任務去重</text>
+<text x="364.0" y="574.6" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">同一根因</text>
+<text x="364.0" y="594.75" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">只建一個任務</text>
+<path d="M454,565 L470,565" fill="none" stroke="#1E63D1" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="474" y="490" width="180" height="150" rx="14" fill="#E8F2FF" stroke="#6FB6FF" stroke-width="1.5"/>
+<text x="564.0" y="546.45" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="700" fill="#1E63D1" text-anchor="middle" xml:space="preserve">② 公平佇列</text>
+<text x="564.0" y="574.6" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">不讓單一事件</text>
+<text x="564.0" y="594.75" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">佔滿資源</text>
+<path d="M654,565 L670,565" fill="none" stroke="#1E63D1" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="674" y="490" width="180" height="150" rx="14" fill="#E8F2FF" stroke="#6FB6FF" stroke-width="1.5"/>
+<text x="764.0" y="546.45" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="700" fill="#1E63D1" text-anchor="middle" xml:space="preserve">③ 並發配額</text>
+<text x="764.0" y="574.6" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">限制同時</text>
+<text x="764.0" y="594.75" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="middle" xml:space="preserve">執行的 Agent 數</text>
+<path d="M854,565 L890,565" fill="none" stroke="#1E63D1" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="894" y="490" width="222" height="150" rx="14" fill="#E3F4F1" stroke="#2A9D8F" stroke-width="1.5"/>
+<text x="1005" y="528" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#2A9D8F" text-anchor="middle" xml:space="preserve">受控數量的 Agent</text>
+<circle cx="975" cy="560" r="9" fill="#2A9D8F"/>
+<circle cx="1005" cy="560" r="9" fill="#2A9D8F"/>
+<circle cx="1035" cy="560" r="9" fill="#2A9D8F"/>
+<text x="1005" y="612" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="500" fill="#5B6680" text-anchor="middle" xml:space="preserve">各自獨立環境</text>
+<text x="60" y="720" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">The Harness is the Product：Harvey 處理 10,000 個 Agent PR 後的結論</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplMzRhYzZkYy02MTVmLTQxODctYjI0Ny0wMzAzMTJjZjE5ZDgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFCO62boLcvXz0mT6f8SzU0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNzE4ZDBjZC0zMjZhLTRiZmUtODI4NS00OTczODI1MzU1MzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqqF1pEHgTEvVySDQ18B+6gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggX/kmW5nxKf0pirawW6LLRxv0AnWMF9K6C2TogGkbZWGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPX4vFafvGeY8p0qtZAsUxoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEm5UgVcfgQVHOeBoyskmd6RmiMGorDcadEm1NYD2U3rZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTslZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmUzNGFjNmRjLTYxNWYtNDE4Ny1iMjQ3LTAzMDMxMmNmMTlkOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUwZTI2NzQwLWJmZmMtNDgyZC04NDA2LWIwZGJiMTM0NWU4N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBf+SZbmfEp/SmKtrBbostHG/QCdYwX0roLZOiAaRtlYaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggfUkmoI0wgQlWsZmstMsq3co0KKMjCuS4l7ALxjGBJBSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggRi5UTNAIh4rq3ZudDjoaQpWjG4yFRrrRY2b57OodCgd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHoZA9iyWYcX4NI1FXYUKiHnJsy5dv9WSW5gaIMsTOCEYW7JFYgcTMEdpn5wb8c4QrpNlSWZLv8KSg4icZFGFCY=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560"><defs><linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#1E63D1"/><stop offset="1" stop-color="#6FB6FF"/></linearGradient><marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E63D1"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6680"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E07A5F"/></marker><marker id="agr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A9D8F"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A6A00"/></marker><marker id="al" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B47B8"/></marker></defs><rect width="1200" height="560" fill="#F8FAFF"/>
+<rect x="0" y="0" width="1200" height="8" fill="url(#sky)"/>
+<text x="60" y="72" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="32" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">過去 12 個月的三個轉折點</text>
+<text x="60" y="110" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">Simon Willison 壓軸演講：Coding Agent 從可用、到能長時間自主、再到能做出有品質的成品</text>
+<text x="60" y="532" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">來源：AI Engineer Code Summit 2026，Simon Willison 壓軸演講</text>
+<text x="1140" y="532" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="500" fill="#5B6680" text-anchor="end" xml:space="preserve">Jazznoodles · AI Engineer Code Summit 2026</text>
+<line x1="120" y1="200" x2="1080" y2="200" stroke="#D5DDEB" stroke-width="4" stroke-linecap="round"/>
+<line x1="120" y1="200" x2="1080" y2="200" stroke="url(#sky)" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+<circle cx="220" cy="200" r="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="5"/>
+<line x1="220" y1="216" x2="220" y2="252" stroke="#1E63D1" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="50" y="256" width="340" height="230" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<rect x="50" y="256" width="340" height="6" rx="3" fill="#1E63D1" stroke="#1E63D1" stroke-width="0"/>
+<rect x="72" y="282" width="137.36" height="28" rx="14.0" fill="#E8F2FF" stroke="#E8F2FF" stroke-width="0"/>
+<text x="140.68" y="300.68" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="600" fill="#1E63D1" text-anchor="middle" xml:space="preserve">轉折 1 · 2025/11</text>
+<text x="72" y="348" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="21" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">Coding Agent 日常化</text>
+<circle cx="78" cy="388" r="3.5" fill="#1E63D1"/>
+<text x="92" y="393" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">Claude Opus 4.5、GPT 5.1 發布</text>
+<circle cx="78" cy="422" r="3.5" fill="#1E63D1"/>
+<text x="92" y="427" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">跨過可用性門檻</text>
+<circle cx="78" cy="456" r="3.5" fill="#1E63D1"/>
+<text x="92" y="461" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">從試用工具變成每天依賴的生產力工具</text>
+<circle cx="600" cy="200" r="14" fill="#FFFFFF" stroke="#5B47B8" stroke-width="5"/>
+<line x1="600" y1="216" x2="600" y2="252" stroke="#5B47B8" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="430" y="256" width="340" height="230" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<rect x="430" y="256" width="340" height="6" rx="3" fill="#5B47B8" stroke="#5B47B8" stroke-width="0"/>
+<rect x="452" y="282" width="64.56" height="28" rx="14.0" fill="#F1EDFF" stroke="#F1EDFF" stroke-width="0"/>
+<text x="484.28" y="300.68" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="600" fill="#5B47B8" text-anchor="middle" xml:space="preserve">轉折 2</text>
+<text x="452" y="348" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="21" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">Fable 級長程自主模型</text>
+<circle cx="458" cy="388" r="3.5" fill="#5B47B8"/>
+<text x="472" y="393" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">Claude Fable 5、GPT 5.6、Gemini 4 Carbon</text>
+<circle cx="458" cy="422" r="3.5" fill="#5B47B8"/>
+<text x="472" y="427" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">目標定義清楚＋給工具 → 數小時試錯</text>
+<circle cx="458" cy="456" r="3.5" fill="#5B47B8"/>
+<text x="472" y="461" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">以大量運算解決複雜問題</text>
+<circle cx="980" cy="200" r="14" fill="#FFFFFF" stroke="#9A6A00" stroke-width="5"/>
+<line x1="980" y1="216" x2="980" y2="252" stroke="#9A6A00" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="810" y="256" width="340" height="230" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<rect x="810" y="256" width="340" height="6" rx="3" fill="#9A6A00" stroke="#9A6A00" stroke-width="0"/>
+<rect x="832" y="282" width="64.56" height="28" rx="14.0" fill="#FFF5DA" stroke="#FFF5DA" stroke-width="0"/>
+<text x="864.28" y="300.68" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="600" fill="#9A6A00" text-anchor="middle" xml:space="preserve">轉折 3</text>
+<text x="832" y="348" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="21" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">Vibe-coded 產品跨過體驗門檻</text>
+<circle cx="838" cy="388" r="3.5" fill="#9A6A00"/>
+<text x="852" y="393" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">輸出不再只是「能跑但無聊」的 Slop</text>
+<circle cx="838" cy="422" r="3.5" fill="#9A6A00"/>
+<text x="852" y="427" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">可要求「把遊戲改得更好玩」</text>
+<circle cx="838" cy="456" r="3.5" fill="#9A6A00"/>
+<text x="852" y="461" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve">自行模擬上千場對戰、迭代 12 小時</text>
+<text x="600" y="560" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="1" font-weight="400" fill="#1F2A44" text-anchor="start" xml:space="preserve"></text></svg>

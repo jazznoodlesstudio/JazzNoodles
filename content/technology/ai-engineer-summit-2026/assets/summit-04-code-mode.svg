@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640"><defs><linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#1E63D1"/><stop offset="1" stop-color="#6FB6FF"/></linearGradient><marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E63D1"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6680"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E07A5F"/></marker><marker id="agr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A9D8F"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A6A00"/></marker><marker id="al" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B47B8"/></marker></defs><rect width="1200" height="640" fill="#F8FAFF"/>
+<rect x="0" y="0" width="1200" height="8" fill="url(#sky)"/>
+<text x="60" y="72" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="32" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">Code Mode：讓 Agent 寫程式呼叫 API</text>
+<text x="60" y="110" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">Factory：一段程式一次呼叫 150 個 API，取代來回 30 次的推論請求</text>
+<text x="60" y="612" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="400" fill="#5B6680" text-anchor="start" xml:space="preserve">來源：Factory 演講</text>
+<text x="1140" y="612" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="500" fill="#5B6680" text-anchor="end" xml:space="preserve">Jazznoodles · AI Engineer Code Summit 2026</text>
+<rect x="60" y="150" width="520" height="380" rx="14" fill="#FFFFFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="84" y="188" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#1F2A44" text-anchor="start" xml:space="preserve">逐次工具呼叫</text>
+<rect x="620" y="150" width="520" height="380" rx="14" fill="#FFFFFF" stroke="#1E63D1" stroke-width="2"/>
+<text x="644" y="188" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="700" fill="#1E63D1" text-anchor="start" xml:space="preserve">Code Mode</text>
+<rect x="110" y="210" width="110" height="40" rx="14" fill="#F1EDFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="165.0" y="235.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">LLM</text>
+<line x1="165" y1="250" x2="165" y2="470" stroke="#D5DDEB" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="420" y="210" width="110" height="40" rx="14" fill="#E8F2FF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="475.0" y="235.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">API</text>
+<line x1="475" y1="250" x2="475" y2="470" stroke="#D5DDEB" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M168,272 L470,272" fill="none" stroke="#5B6680" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ag)"/>
+<path d="M470,288 L168,288" fill="none" stroke="#5B47B8" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#al)"/>
+<path d="M168,312 L470,312" fill="none" stroke="#5B6680" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ag)"/>
+<path d="M470,328 L168,328" fill="none" stroke="#5B47B8" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#al)"/>
+<path d="M168,352 L470,352" fill="none" stroke="#5B6680" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ag)"/>
+<path d="M470,368 L168,368" fill="none" stroke="#5B47B8" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#al)"/>
+<text x="320" y="398" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="14" font-weight="600" fill="#5B6680" text-anchor="middle" xml:space="preserve">⋮  共 30 次往返</text>
+<path d="M168,432 L470,432" fill="none" stroke="#5B6680" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ag)"/>
+<path d="M470,448 L168,448" fill="none" stroke="#5B47B8" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#al)"/>
+<text x="320" y="500" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#E07A5F" text-anchor="middle" xml:space="preserve">每次結果都塞回 Context → Token 百萬級</text>
+<rect x="650" y="210" width="110" height="40" rx="14" fill="#F1EDFF" stroke="#D5DDEB" stroke-width="1.5"/>
+<text x="705.0" y="235.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1F2A44" text-anchor="middle" xml:space="preserve">LLM</text>
+<path d="M760,230 L820,230" fill="none" stroke="#1E63D1" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="824" y="205" width="290" height="110" rx="10" fill="#1F2A44" stroke="#1F2A44" stroke-width="1.5"/>
+<text x="840" y="234" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">for acct in accounts:  # 150 筆</text>
+<text x="840" y="256" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">    r = api.get(acct.id)</text>
+<text x="840" y="278" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">    rows.append(check(r))</text>
+<text x="840" y="300" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="400" fill="#E8F2FF" text-anchor="start" xml:space="preserve">print(summary(rows))</text>
+<path d="M969,315 L969,355" fill="none" stroke="#1E63D1" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="824" y="359" width="290" height="60" rx="14" fill="#E8F2FF" stroke="#6FB6FF" stroke-width="1.5"/>
+<text x="969.0" y="394.25" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#1E63D1" text-anchor="middle" xml:space="preserve">執行環境呼叫 150 個 API</text>
+<path d="M824,389 L705,389 L705,254" fill="none" stroke="#2A9D8F" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#agr)"/>
+<text x="715" y="420" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="13" font-weight="600" fill="#2A9D8F" text-anchor="start" xml:space="preserve">只回傳摘要</text>
+<text x="880" y="500" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="15" font-weight="700" fill="#2A9D8F" text-anchor="middle" xml:space="preserve">中間資料留在執行環境 → Token 約 6 萬</text>
+<text x="600" y="572" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="600" fill="#1F2A44" text-anchor="middle" xml:space="preserve">30 次推論往返 → 1 段程式　｜　速度快上數十倍　｜　Token：百萬級 → 約 6 萬</text></svg>
