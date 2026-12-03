@@ -22,3 +22,4 @@ order: 0
 2. [[summit-02-system-one|System One 決策模型如何重塑軟體架構]]
 3. [[summit-03-harness|給模型一台電腦，而不是工具箱]]
 4. [[summit-04-factory-infra|月產萬筆 PR 不翻車：軟體工廠的底層基礎設施]]
+5. [[summit-05-multi-agent-resilience|當 Sub-agents 成為分散式系統：從事前驗證、KV Cache 防禦到復原鍵]]

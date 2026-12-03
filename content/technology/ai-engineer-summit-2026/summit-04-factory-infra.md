@@ -145,3 +145,5 @@ Duolingo 用 Agent 為龐大且老舊的 iOS 程式碼庫補了超過 20 萬行�
 ---
 
 上一篇：[[summit-03-harness|Summit 解讀 03｜給模型一台電腦，而不是工具箱]]
+
+下一篇：[[summit-05-multi-agent-resilience|Summit 解讀 05｜當 Sub-agents 成為分散式系統：從事前驗證、KV Cache 防禦到復原鍵]]
