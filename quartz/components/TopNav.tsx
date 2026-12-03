@@ -11,9 +11,7 @@ const ITEMS: Item[] = [
   { label: "Product & Business", slug: "product-business/", match: "product-business", cat: "know" },
   { label: "Faith", slug: "faith/", match: "faith", cat: "know" },
   { label: "Creative Studio", slug: "creative-studio/", match: "creative-studio", cat: "create" },
-  { label: "Travel", slug: "travel/", match: "travel", cat: "travel" },
   { label: "Lab", slug: "lab/", match: "lab", cat: "create" },
-  { label: "Notes", slug: "notes/", match: "notes", cat: "none" },
   { label: "About", slug: "about", match: "about", cat: "none" },
 ]
 
