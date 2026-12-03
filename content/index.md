@@ -10,7 +10,6 @@ socialImage: og-home.jpg
 
 <div class="jn-section-head" id="categories">
 <h2 class="jn-h2">探索分類</h2>
-<span>六個領域，一個好奇心 · 分類色：藍＝技術、青＝知識與信仰、紫＝創作與實驗</span>
 </div>
 
 <div class="jn-cards">
