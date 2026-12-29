@@ -90,9 +90,6 @@ MV 沒有照著聖經一幕一幕演，而是另外寫了一個少年的故事�
 
 這支影片沒辦法讓它變小。但如果你看完，願意再試一次，我就很高興了。
 
-> [!tip] 一句話記住
-> ==微小沒關係，不退後就好。==
-
 ▶ [在 YouTube 看完整 MV](https://www.youtube.com/watch?v=R8T92uouL6w&cc_load_policy=1&cc_lang_pref=zh-TW)
 
 ▶ [24 秒短片](https://www.youtube.com/shorts/75Yif6l4nvI)
